@@ -1,0 +1,612 @@
+{
+"_note": "Each entry: [title, url, kind]. kind: read | watch | do | ref. Mostly free. Prefer official docs for fast-moving tools.",
+"_core": [
+ ["AI Engineering (Chip Huyen, O'Reilly book, paid) - the closest single book to this whole curriculum", "https://www.oreilly.com/library/view/ai-engineering/9781098166298/", "read"],
+ ["Dive into Deep Learning (free interactive book, PyTorch code)", "https://d2l.ai/", "read"],
+ ["Andrej Karpathy - Neural Networks: Zero to Hero (video series)", "https://karpathy.ai/zero-to-hero.html", "watch"],
+ ["Hugging Face LLM Course (free)", "https://huggingface.co/learn/llm-course", "do"],
+ ["Build a Large Language Model From Scratch - code repo (Sebastian Raschka)", "https://github.com/rasbt/LLMs-from-scratch", "do"],
+ ["Mathematics for Machine Learning (free book)", "https://mml-book.github.io/", "read"]
+],
+"0.1.1": [
+ ["Python tutorial: virtual environments and packages", "https://docs.python.org/3/tutorial/venv.html", "read", "start"],
+ ["uv - fast Python project and dependency manager", "https://docs.astral.sh/uv/", "ref"],
+ ["Pro Git book (chapters 1-3)", "https://git-scm.com/book/en/v2", "read", "must"],
+ ["The Missing Semester of Your CS Education (shell, Git, tooling)", "https://missing.csail.mit.edu/", "watch"]
+],
+"0.1.2": [
+ ["Tim Dettmers - Which GPU(s) to get for deep learning", "https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/", "read"],
+ ["Google Colab FAQ (free tier limits, GPUs)", "https://research.google.com/colaboratory/faq.html", "ref", "start must"],
+ ["Kaggle Notebooks docs (free weekly GPU quota)", "https://www.kaggle.com/docs/notebooks", "ref"],
+ ["RunPod pricing (example on-demand GPU cloud)", "https://www.runpod.io/pricing", "ref"]
+],
+"0.1.3": [
+ ["START HERE: Maths Foundations checklist (28 topics, practice problems with answers)", "/maths.html", "do", "start must"],
+ ["3Blue1Brown - Essence of Linear Algebra", "https://www.3blue1brown.com/topics/linear-algebra", "watch"],
+ ["3Blue1Brown - Essence of Calculus", "https://www.3blue1brown.com/topics/calculus", "watch"],
+ ["Khan Academy - Statistics and probability", "https://www.khanacademy.org/math/statistics-probability", "do"],
+ ["Mathematics for Machine Learning (ch. 2, 5, 6)", "https://mml-book.github.io/", "read"]
+],
+"1.1.1": [
+ ["Elements of AI (free intro course)", "https://www.elementsofai.com/", "do", "start must"],
+ ["Google Machine Learning Crash Course", "https://developers.google.com/machine-learning/crash-course", "do"],
+ ["Andrew Ng - Machine Learning Specialization (audit free)", "https://www.coursera.org/specializations/machine-learning-introduction", "watch"]
+],
+"1.1.2": [
+ ["scikit-learn User Guide (supervised and unsupervised sections)", "https://scikit-learn.org/stable/user_guide.html", "read", "start must"],
+ ["OpenAI Spinning Up - Key concepts in RL", "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html", "read"],
+ ["Sutton & Barto - Reinforcement Learning: An Introduction (ch. 1)", "http://incompleteideas.net/book/the-book-2nd.html", "read"]
+],
+"1.1.3": [
+ ["Kaggle Learn - Intro to Machine Learning", "https://www.kaggle.com/learn/intro-to-machine-learning", "do", "start must"],
+ ["scikit-learn - Cross-validation and train/test splits", "https://scikit-learn.org/stable/modules/cross_validation.html", "read"],
+ ["pandas - Getting started", "https://pandas.pydata.org/docs/getting_started/index.html", "ref"]
+],
+"1.2.1": [
+ ["3Blue1Brown - Essence of Linear Algebra (ch. 1-4)", "https://www.3blue1brown.com/topics/linear-algebra", "watch", "start"],
+ ["NumPy - the absolute basics for beginners", "https://numpy.org/doc/stable/user/absolute_beginners.html", "do", "must"],
+ ["Dive into Deep Learning - 2.3 Linear Algebra", "https://d2l.ai/chapter_preliminaries/linear-algebra.html", "read"]
+],
+"1.2.2": [
+ ["Seeing Theory - visual probability and statistics", "https://seeing-theory.brown.edu/", "read", "start must"],
+ ["StatQuest (YouTube) - statistics and ML explained clearly", "https://www.youtube.com/@statquest", "watch"],
+ ["Think Stats (free book, Python)", "https://greenteapress.com/wp/think-stats-2e/", "read"],
+ ["Dive into Deep Learning - 2.6 Probability and Statistics", "https://d2l.ai/chapter_preliminaries/probability.html", "read"]
+],
+"1.2.3": [
+ ["Andrew Ng ML Specialization - Course 1 (regression, classification)", "https://www.coursera.org/specializations/machine-learning-introduction", "watch", "start"],
+ ["scikit-learn - Linear models", "https://scikit-learn.org/stable/modules/linear_model.html", "ref", "must"],
+ ["Stanford CS229 lecture notes (ch. 1-2)", "https://cs229.stanford.edu/main_notes.pdf", "read"]
+],
+"1.2.4": [
+ ["3Blue1Brown - Gradient descent, how neural networks learn", "https://www.3blue1brown.com/lessons/gradient-descent", "watch", "start must"],
+ ["Sebastian Ruder - An overview of gradient descent optimization algorithms", "https://www.ruder.io/optimizing-gradient-descent/", "read"],
+ ["Dive into Deep Learning - Optimization Algorithms", "https://d2l.ai/chapter_optimization/index.html", "read"]
+],
+"1.2.5": [
+ ["Google ML Crash Course - Datasets, generalization and overfitting", "https://developers.google.com/machine-learning/crash-course/overfitting", "do", "start"],
+ ["Google ML Crash Course - Accuracy, recall, precision", "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall", "do", "must"],
+ ["scikit-learn - Metrics and scoring", "https://scikit-learn.org/stable/modules/model_evaluation.html", "ref"]
+],
+"1.3.1": [
+ ["3Blue1Brown - Neural networks series", "https://www.3blue1brown.com/topics/neural-networks", "watch", "start must"],
+ ["Michael Nielsen - Neural Networks and Deep Learning, ch. 1", "https://neuralnetworksanddeeplearning.com/chap1.html", "read"]
+],
+"1.3.2": [
+ ["Dive into Deep Learning - Multilayer Perceptrons", "https://d2l.ai/chapter_multilayer-perceptrons/index.html", "read", "start"],
+ ["Michael Nielsen - Neural Networks and Deep Learning, ch. 1 (network code)", "https://neuralnetworksanddeeplearning.com/chap1.html", "do", "must"]
+],
+"1.3.3": [
+ ["Dive into Deep Learning - Forward and backward propagation", "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html", "read", "start must"],
+ ["Stanford CS231n - Neural Networks Part 1", "https://cs231n.github.io/neural-networks-1/", "read"]
+],
+"1.3.4": [
+ ["Karpathy - The spelled-out intro to backprop: building micrograd", "https://www.youtube.com/watch?v=VMj-3S1tku0", "watch", "must"],
+ ["3Blue1Brown - Backpropagation", "https://www.3blue1brown.com/lessons/backpropagation", "watch", "start"],
+ ["Stanford CS231n - Backpropagation, intuitions", "https://cs231n.github.io/optimization-2/", "read"],
+ ["Michael Nielsen - ch. 2, How backpropagation works", "https://neuralnetworksanddeeplearning.com/chap2.html", "read"]
+],
+"1.3.5": [
+ ["PyTorch - Learn the Basics (official tutorial)", "https://docs.pytorch.org/tutorials/beginner/basics/intro.html", "do", "start must"],
+ ["PyTorch - Automatic differentiation with torch.autograd", "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html", "do"],
+ ["Learn PyTorch for Deep Learning (free online book)", "https://www.learnpytorch.io/", "read"]
+],
+"1.3.6": [
+ ["PyTorch - Optimizing model parameters (training loop)", "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html", "do", "start must"],
+ ["Karpathy - A Recipe for Training Neural Networks", "https://karpathy.github.io/2019/04/25/recipe/", "read"],
+ ["fast.ai - Practical Deep Learning for Coders", "https://course.fast.ai/", "watch"]
+],
+"2.1.1": [
+ ["Jurafsky & Martin - Speech and Language Processing (ch. 2-3)", "https://web.stanford.edu/~jurafsky/slp3/", "read"],
+ ["Karpathy - Building makemore (bigram language model)", "https://www.youtube.com/watch?v=PaCmpygFfXo", "watch"],
+ ["Hugging Face LLM Course - ch. 1", "https://huggingface.co/learn/llm-course/chapter1/1", "read", "start must"]
+],
+"2.1.2": [
+ ["Karpathy - Let's build the GPT Tokenizer", "https://www.youtube.com/watch?v=zduSFxRajkE", "watch", "start"],
+ ["minbpe - minimal BPE tokenizer code", "https://github.com/karpathy/minbpe", "do", "must"],
+ ["Hugging Face LLM Course - ch. 6, The Tokenizers library", "https://huggingface.co/learn/llm-course/chapter6/1", "do"],
+ ["Tiktokenizer - see how real models tokenize text", "https://tiktokenizer.vercel.app/", "ref"]
+],
+"2.1.3": [
+ ["Jay Alammar - The Illustrated Word2vec", "https://jalammar.github.io/illustrated-word2vec/", "read", "start"],
+ ["Jurafsky & Martin - ch. 6, Vector Semantics and Embeddings", "https://web.stanford.edu/~jurafsky/slp3/", "read"],
+ ["Sentence Transformers documentation", "https://sbert.net/", "do", "must"]
+],
+"2.2.1": [
+ ["Chris Olah - Understanding LSTM Networks", "https://colah.github.io/posts/2015-08-Understanding-LSTMs/", "read"],
+ ["Vaswani et al. - Attention Is All You Need (paper)", "https://arxiv.org/abs/1706.03762", "read"],
+ ["Jay Alammar - The Illustrated Transformer", "https://jalammar.github.io/illustrated-transformer/", "read", "start must"]
+],
+"2.2.2": [
+ ["3Blue1Brown - Attention in transformers, visually explained", "https://www.3blue1brown.com/lessons/attention", "watch", "start"],
+ ["Karpathy - Let's build GPT from scratch, in code", "https://www.youtube.com/watch?v=kCc8FmEb1nY", "watch", "must"],
+ ["Dive into Deep Learning - Attention Mechanisms and Transformers", "https://d2l.ai/chapter_attention/index.html", "read"]
+],
+"2.2.3": [
+ ["The Annotated Transformer (Harvard NLP, line-by-line code)", "https://nlp.seas.harvard.edu/annotated-transformer/", "do", "must"],
+ ["Amirhossein Kazemnejad - Transformer positional encoding explained", "https://kazemnejad.com/blog/transformer_architecture_positional_encoding/", "read"],
+ ["Jay Alammar - The Illustrated Transformer", "https://jalammar.github.io/illustrated-transformer/", "read", "start"]
+],
+"2.2.4": [
+ ["Jay Alammar - The Illustrated GPT-2", "https://jalammar.github.io/illustrated-gpt2/", "read", "start"],
+ ["Transformer Explainer (interactive GPT-2 in the browser)", "https://poloclub.github.io/transformer-explainer/", "ref"],
+ ["nanoGPT (Karpathy)", "https://github.com/karpathy/nanoGPT", "do"],
+ ["LLMs-from-scratch - ch. 3-4 (Raschka)", "https://github.com/rasbt/LLMs-from-scratch", "do", "must"]
+],
+"2.3.1": [
+ ["Karpathy - Deep Dive into LLMs like ChatGPT", "https://www.youtube.com/watch?v=7xTGNNLPyMI", "watch"],
+ ["Karpathy - Intro to Large Language Models (1 hour)", "https://www.youtube.com/watch?v=zjkBMFhNj_g", "watch", "start must"],
+ ["Ouyang et al. - InstructGPT paper", "https://arxiv.org/abs/2203.02155", "read"]
+],
+"2.3.2": [
+ ["Hugging Face - How to generate text (decoding methods)", "https://huggingface.co/blog/how-to-generate", "read", "start must"],
+ ["Transformers - Generation strategies", "https://huggingface.co/docs/transformers/generation_strategies", "ref"],
+ ["Claude docs - Context windows", "https://platform.claude.com/docs/en/build-with-claude/context-windows", "ref"]
+],
+"2.3.3": [
+ ["Maarten Grootendorst - A Visual Guide to Quantization", "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization", "read", "start must"],
+ ["Hugging Face Hub - GGUF format", "https://huggingface.co/docs/hub/gguf", "ref"],
+ ["Transformers - Quantization overview", "https://huggingface.co/docs/transformers/main/en/quantization/overview", "ref"],
+ ["safetensors docs", "https://huggingface.co/docs/safetensors", "ref"]
+],
+"2.3.4": [
+ ["Ollama (README, model library, API)", "https://github.com/ollama/ollama", "do", "start"],
+ ["ollama-python client", "https://github.com/ollama/ollama-python", "do", "must"],
+ ["Transformers - Pipelines", "https://huggingface.co/docs/transformers/main_classes/pipelines", "ref"]
+],
+"2.3.5": [
+ ["Claude API overview", "https://platform.claude.com/docs/en/api/overview", "ref", "start"],
+ ["Claude API - Rate limits", "https://platform.claude.com/docs/en/api/rate-limits", "ref", "must"],
+ ["OpenAI API docs", "https://developers.openai.com/api/docs", "ref"],
+ ["Tenacity - retry library for Python", "https://tenacity.readthedocs.io/en/latest/", "do"]
+],
+"2.4.1": [
+ ["Anthropic - Interactive prompt engineering tutorial", "https://github.com/anthropics/prompt-eng-interactive-tutorial", "do", "start must"],
+ ["Claude docs - Prompting best practices", "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices", "read"],
+ ["OpenAI - Prompt engineering guide", "https://developers.openai.com/api/docs/guides/prompt-engineering", "read"]
+],
+"2.4.2": [
+ ["Claude docs - Structured outputs", "https://platform.claude.com/docs/en/build-with-claude/structured-outputs", "read", "start"],
+ ["OpenAI - Structured model outputs", "https://developers.openai.com/api/docs/guides/structured-outputs", "read"],
+ ["Instructor - structured outputs in Python", "https://python.useinstructor.com/", "do"],
+ ["Promptfoo - compare and test prompts", "https://www.promptfoo.dev/docs/intro/", "do", "must"]
+],
+"2.4.3": [
+ ["Anthropic - Effective context engineering for AI agents", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "read", "start"],
+ ["Claude docs - Prompt caching", "https://platform.claude.com/docs/en/build-with-claude/prompt-caching", "ref", "must"],
+ ["Claude docs - Compaction", "https://platform.claude.com/docs/en/build-with-claude/compaction", "ref"],
+ ["OpenAI - Prompt caching", "https://developers.openai.com/api/docs/guides/prompt-caching", "ref"]
+],
+"2.4.4": [
+ ["Sebastian Raschka - Understanding reasoning LLMs", "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms", "read", "start must"],
+ ["Claude docs - Extended thinking", "https://platform.claude.com/docs/en/build-with-claude/extended-thinking", "ref"],
+ ["OpenAI - Reasoning models", "https://developers.openai.com/api/docs/guides/reasoning", "ref"]
+],
+"2.5.1": [
+ ["Hamel Husain - Your AI Product Needs Evals", "https://hamel.dev/blog/posts/evals/", "read", "start"],
+ ["Claude docs - Define success criteria and build evaluations", "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests", "read", "must"],
+ ["Hamel Husain - AI evals FAQ", "https://hamel.dev/blog/posts/evals-faq/", "ref"]
+],
+"2.5.2": [
+ ["Hamel Husain - Using LLM-as-a-judge: a complete guide", "https://hamel.dev/blog/posts/llm-judge/", "read", "start must"],
+ ["Eugene Yan - Evaluating the effectiveness of LLM evaluators", "https://eugeneyan.com/writing/llm-evaluators/", "read"],
+ ["Zheng et al. - Judging LLM-as-a-Judge (paper)", "https://arxiv.org/abs/2306.05685", "read"]
+],
+"2.5.3": [
+ ["pytest documentation", "https://docs.pytest.org/en/stable/", "do", "start"],
+ ["GitHub Actions - Quickstart", "https://docs.github.com/en/actions/get-started/quickstart", "do", "must"],
+ ["Promptfoo - evals from the command line and CI", "https://www.promptfoo.dev/docs/intro/", "ref"]
+],
+"3.1.1": [
+ ["Lewis et al. - Retrieval-Augmented Generation (original paper)", "https://arxiv.org/abs/2005.11401", "read"],
+ ["Anthropic - Introducing Contextual Retrieval", "https://www.anthropic.com/research/contextual-retrieval", "read"],
+ ["Pinecone - Retrieval-Augmented Generation", "https://www.pinecone.io/learn/retrieval-augmented-generation/", "read", "start must"]
+],
+"3.1.2": [
+ ["PyMuPDF documentation", "https://pymupdf.readthedocs.io/en/latest/", "ref"],
+ ["python-docx documentation", "https://python-docx.readthedocs.io/en/latest/", "ref"],
+ ["Docling (PDF/DOCX to structured text)", "https://docling-project.github.io/docling/", "do", "start must"],
+ ["Microsoft MarkItDown", "https://github.com/microsoft/markitdown", "do"]
+],
+"3.1.3": [
+ ["Unstructured - open source docs (partition, clean, metadata)", "https://docs.unstructured.io/open-source/introduction/overview", "ref", "start"],
+ ["Pydantic - define metadata schemas", "https://pydantic.dev/docs/validation/latest/get-started/", "ref", "must"],
+ ["ftfy - fixes broken Unicode text", "https://ftfy.readthedocs.io/en/latest/", "ref"]
+],
+"3.1.4": [
+ ["Pinecone - Chunking strategies for LLM applications", "https://www.pinecone.io/learn/chunking-strategies/", "read", "start must"],
+ ["Chroma Research - Evaluating chunking strategies", "https://www.trychroma.com/research/evaluating-chunking", "read"],
+ ["ChunkViz - visualise chunk splitters", "https://chunkviz.up.railway.app/", "ref"]
+],
+"3.1.5": [
+ ["Hamel Husain - Your AI Product Needs Evals", "https://hamel.dev/blog/posts/evals/", "read", "start must"],
+ ["Claude docs - Define success criteria and build evaluations", "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests", "read"],
+ ["Ragas documentation (test set generation)", "https://docs.ragas.io/en/stable/", "ref"]
+],
+"3.1.6": [
+ ["Docling (layout, tables and OCR)", "https://docling-project.github.io/docling/", "do", "start must"],
+ ["Tesseract OCR", "https://github.com/tesseract-ocr/tesseract", "ref"],
+ ["PaddleOCR", "https://github.com/PaddlePaddle/PaddleOCR", "ref"],
+ ["Claude docs - PDF support", "https://platform.claude.com/docs/en/build-with-claude/pdf-support", "read"],
+ ["Claude docs - Vision", "https://platform.claude.com/docs/en/build-with-claude/vision", "read"]
+],
+"3.2.1": [
+ ["Sentence Transformers documentation", "https://sbert.net/", "do", "start must"],
+ ["MTEB embedding leaderboard", "https://huggingface.co/spaces/mteb/leaderboard", "ref"],
+ ["OpenAI - Embeddings guide", "https://developers.openai.com/api/docs/guides/embeddings", "read"]
+],
+"3.2.2": [
+ ["Pinecone - Vector similarity explained", "https://www.pinecone.io/learn/vector-similarity/", "read", "start must"],
+ ["Pinecone - HNSW explained", "https://www.pinecone.io/learn/series/faiss/hnsw/", "read"],
+ ["FAISS wiki", "https://github.com/facebookresearch/faiss/wiki", "ref"]
+],
+"3.2.3": [
+ ["pgvector README (install, HNSW/IVFFlat indexes)", "https://github.com/pgvector/pgvector", "do", "start must"],
+ ["pgvector-python (psycopg, SQLAlchemy examples)", "https://github.com/pgvector/pgvector-python", "do"],
+ ["Supabase - AI and vectors guide", "https://supabase.com/docs/guides/ai", "read"]
+],
+"3.2.4": [
+ ["pgvector README - filtering section", "https://github.com/pgvector/pgvector#filtering", "read", "start must"],
+ ["Qdrant - Filtering concepts", "https://qdrant.tech/documentation/search/filtering/", "read"]
+],
+"3.3.1": [
+ ["Elastic - Practical BM25, the algorithm and its variables", "https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables", "read", "start"],
+ ["PostgreSQL - Full text search", "https://www.postgresql.org/docs/current/textsearch.html", "ref", "must"],
+ ["rank_bm25 (Python)", "https://github.com/dorianbrown/rank_bm25", "do"],
+ ["Manning et al. - Introduction to Information Retrieval (free book)", "https://nlp.stanford.edu/IR-book/", "read"]
+],
+"3.3.2": [
+ ["Supabase - Hybrid search with Postgres", "https://supabase.com/docs/guides/ai/hybrid-search", "do", "start must"],
+ ["Cormack et al. - Reciprocal Rank Fusion (paper)", "https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf", "read"],
+ ["Anthropic - Contextual Retrieval (BM25 + embeddings)", "https://www.anthropic.com/research/contextual-retrieval", "read"]
+],
+"3.3.3": [
+ ["Pinecone - Rerankers and two-stage retrieval", "https://www.pinecone.io/learn/series/rag/rerankers/", "read", "start"],
+ ["Sentence Transformers - Cross-encoder usage", "https://sbert.net/docs/cross_encoder/usage/usage.html", "do", "must"],
+ ["Cohere - Rerank overview", "https://docs.cohere.com/docs/rerank-overview", "ref"]
+],
+"3.3.4": [
+ ["Gao et al. - HyDE: Precise Zero-Shot Dense Retrieval (paper)", "https://arxiv.org/abs/2212.10496", "read", "start must"],
+ ["Ma et al. - Query Rewriting for Retrieval-Augmented LLMs (paper)", "https://arxiv.org/abs/2305.14283", "read"]
+],
+"3.4.1": [
+ ["Claude docs - Prompt engineering overview", "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview", "read", "start"],
+ ["Claude docs - Long context prompting tips", "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/long-context-tips", "read", "must"],
+ ["Liu et al. - Lost in the Middle (paper)", "https://arxiv.org/abs/2307.03172", "read"]
+],
+"3.4.2": [
+ ["Claude docs - Citations", "https://platform.claude.com/docs/en/build-with-claude/citations", "ref", "start"],
+ ["FastAPI tutorial", "https://fastapi.tiangolo.com/tutorial/", "do", "must"]
+],
+"3.4.3": [
+ ["Ragas documentation (faithfulness, context precision/recall)", "https://docs.ragas.io/en/stable/", "ref", "must"],
+ ["TruLens - The RAG triad", "https://www.trulens.org/getting_started/core_concepts/rag_triad/", "read", "start"],
+ ["Pinecone - Evaluation measures in information retrieval", "https://www.pinecone.io/learn/offline-evaluation/", "read"]
+],
+"3.4.4": [
+ ["Barnett et al. - Seven Failure Points When Engineering a RAG System", "https://arxiv.org/abs/2401.05856", "read", "start"],
+ ["Hamel Husain - A Field Guide to Rapidly Improving AI Products", "https://hamel.dev/blog/posts/field-guide/", "read", "must"]
+],
+"3.4.5": [
+ ["OWASP Top 10 for LLM Applications", "https://genai.owasp.org/llm-top-10/", "read", "must"],
+ ["Simon Willison - Prompt injection series", "https://simonwillison.net/series/prompt-injection/", "read", "start"],
+ ["Greshake et al. - Indirect Prompt Injection (paper)", "https://arxiv.org/abs/2302.12173", "read"]
+],
+"3.4.6": [
+ ["Supabase - RAG with permissions", "https://supabase.com/docs/guides/ai/rag-with-permissions", "do", "start must"],
+ ["PostgreSQL - Row security policies", "https://www.postgresql.org/docs/current/ddl-rowsecurity.html", "ref"],
+ ["Presidio - detect and redact personal data", "https://github.com/data-privacy-stack/presidio", "do"],
+ ["OWASP Top 10 for LLM Applications", "https://genai.owasp.org/llm-top-10/", "read"]
+],
+"P3": [
+ ["Claude Cookbooks (RAG and contextual retrieval notebooks)", "https://github.com/anthropics/claude-cookbooks", "do", "start must"],
+ ["pgvector README", "https://github.com/pgvector/pgvector", "ref"],
+ ["FastAPI tutorial", "https://fastapi.tiangolo.com/tutorial/", "ref"]
+],
+"4.1.1": [
+ ["Anthropic - Building effective agents", "https://www.anthropic.com/research/building-effective-agents", "read", "start must"],
+ ["Lilian Weng - LLM Powered Autonomous Agents", "https://lilianweng.github.io/posts/2023-06-23-agent/", "read"],
+ ["Hugging Face Agents Course", "https://huggingface.co/learn/agents-course/unit0/introduction", "do"]
+],
+"4.1.2": [
+ ["Claude docs - Tool use overview", "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview", "do", "start must"],
+ ["OpenAI - Function calling guide", "https://developers.openai.com/api/docs/guides/function-calling", "read"]
+],
+"4.1.3": [
+ ["JSON Schema - Getting started step by step", "https://json-schema.org/learn/getting-started-step-by-step", "read"],
+ ["Pydantic documentation", "https://pydantic.dev/docs/validation/latest/get-started/", "ref", "must"],
+ ["Instructor - structured outputs from LLMs", "https://python.useinstructor.com/", "do"],
+ ["Claude docs - Structured outputs", "https://platform.claude.com/docs/en/build-with-claude/structured-outputs", "ref", "start"]
+],
+"4.1.4": [
+ ["Yao et al. - ReAct: Synergizing Reasoning and Acting (paper)", "https://arxiv.org/abs/2210.03629", "read"],
+ ["Anthropic - Building effective agents (the agent loop)", "https://www.anthropic.com/research/building-effective-agents", "read"],
+ ["Hugging Face Agents Course - Unit 1 (thought, action, observation)", "https://huggingface.co/learn/agents-course/unit1/introduction", "do", "start must"]
+],
+"4.2.1": [
+ ["Anthropic - Effective context engineering for AI agents", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "read", "start must"],
+ ["LangGraph docs (state, persistence)", "https://docs.langchain.com/oss/python/langgraph/overview", "ref"]
+],
+"4.2.2": [
+ ["Packer et al. - MemGPT: Towards LLMs as Operating Systems (paper)", "https://arxiv.org/abs/2310.08560", "read"],
+ ["Lilian Weng - LLM Powered Autonomous Agents (memory section)", "https://lilianweng.github.io/posts/2023-06-23-agent/", "read", "start must"],
+ ["Mem0 docs (memory layer example)", "https://docs.mem0.ai/introduction", "ref"]
+],
+"4.2.3": [
+ ["Wang et al. - Plan-and-Solve Prompting (paper)", "https://arxiv.org/abs/2305.04091", "read"],
+ ["Lilian Weng - Agents, planning section", "https://lilianweng.github.io/posts/2023-06-23-agent/", "read", "start must"],
+ ["Anthropic - How we built our multi-agent research system", "https://www.anthropic.com/research/multi-agent-research-system", "read"]
+],
+"4.2.4": [
+ ["AWS Builders' Library - Timeouts, retries and backoff with jitter", "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter", "read", "start"],
+ ["Claude API - Errors", "https://platform.claude.com/docs/en/api/errors", "ref"],
+ ["Tenacity - retry library for Python", "https://tenacity.readthedocs.io/en/latest/", "do", "must"]
+],
+"4.3.1": [
+ ["LangGraph docs (current, official)", "https://docs.langchain.com/oss/python/langgraph/overview", "read"],
+ ["LangChain Academy - Introduction to LangGraph (free course)", "https://academy.langchain.com/courses/intro-to-langgraph", "watch", "start must"],
+ ["LangGraph GitHub (examples)", "https://github.com/langchain-ai/langgraph", "ref"]
+],
+"4.3.2": [
+ ["LangGraph docs - Graph API (nodes, edges, conditional edges)", "https://docs.langchain.com/oss/python/langgraph/overview", "read"],
+ ["LangChain Academy - Introduction to LangGraph, module 1", "https://academy.langchain.com/courses/intro-to-langgraph", "do", "start must"]
+],
+"4.3.3": [
+ ["LangGraph docs - Persistence, checkpointers, interrupts", "https://docs.langchain.com/oss/python/langgraph/overview", "read"],
+ ["LangChain Academy - Introduction to LangGraph, modules 2-3", "https://academy.langchain.com/courses/intro-to-langgraph", "do", "start must"]
+],
+"4.3.4": [
+ ["LangGraph docs - Human-in-the-loop", "https://docs.langchain.com/oss/python/langgraph/overview", "read"],
+ ["LangChain Academy - Introduction to LangGraph, module 3", "https://academy.langchain.com/courses/intro-to-langgraph", "do", "start must"]
+],
+"4.4.1": [
+ ["Anthropic - Building effective agents (routing, prompt chaining)", "https://www.anthropic.com/research/building-effective-agents", "read", "start must"],
+ ["OpenAI Agents SDK (handoffs, orchestration)", "https://openai.github.io/openai-agents-python/", "ref"]
+],
+"4.4.2": [
+ ["Anthropic - How we built our multi-agent research system", "https://www.anthropic.com/research/multi-agent-research-system", "read", "must"],
+ ["Cognition - Don't Build Multi-Agents (the counter-argument)", "https://cognition.com/blog/dont-build-multi-agents", "read"],
+ ["Anthropic - Building effective agents (parallelization, orchestrator-workers)", "https://www.anthropic.com/research/building-effective-agents", "read", "start"]
+],
+"4.4.3": [
+ ["Langfuse docs (open-source tracing and evals)", "https://langfuse.com/docs", "do", "start must"],
+ ["OpenTelemetry - Generative AI semantic conventions", "https://opentelemetry.io/docs/specs/semconv/gen-ai/", "ref"],
+ ["Arize Phoenix (open-source observability)", "https://github.com/Arize-ai/phoenix", "ref"],
+ ["Hamel Husain - Your AI Product Needs Evals", "https://hamel.dev/blog/posts/evals/", "read"]
+],
+"4.4.4": [
+ ["Simon Willison - The lethal trifecta for AI agents", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "read", "start"],
+ ["OWASP GenAI Security Project (LLM and agentic threats)", "https://genai.owasp.org/", "read", "must"],
+ ["NVIDIA NeMo Guardrails", "https://github.com/NVIDIA-NeMo/Guardrails", "ref"]
+],
+"4.5.1": [
+ ["MCP docs - Architecture overview", "https://modelcontextprotocol.io/docs/learn/architecture", "read", "start must"],
+ ["Anthropic Academy - Introduction to Model Context Protocol (free)", "https://anthropic.skilljar.com/introduction-to-model-context-protocol", "watch"],
+ ["MCP specification (latest)", "https://modelcontextprotocol.io/specification/latest", "ref"]
+],
+"4.5.2": [
+ ["JSON-RPC 2.0 specification", "https://www.jsonrpc.org/specification", "read", "start"],
+ ["MCP spec - Versioning and Compatibility (replaced the older Lifecycle page)", "https://modelcontextprotocol.io/specification/latest/basic/lifecycle", "read"],
+ ["MCP spec - Changelog (what changed in the latest version)", "https://modelcontextprotocol.io/specification/latest/changelog", "read"],
+ ["MCP Inspector (watch real messages)", "https://github.com/modelcontextprotocol/inspector", "do", "must"]
+],
+"4.5.3": [
+ ["MCP docs - Build an MCP server", "https://modelcontextprotocol.io/docs/develop/build-server", "do", "start must"],
+ ["MCP Python SDK", "https://github.com/modelcontextprotocol/python-sdk", "ref"],
+ ["MCP spec - Server tools", "https://modelcontextprotocol.io/specification/latest/server/tools", "ref"],
+ ["MCP spec - Resources", "https://modelcontextprotocol.io/specification/latest/server/resources", "ref"]
+],
+"4.5.4": [
+ ["MCP spec - Transports (stdio, Streamable HTTP)", "https://modelcontextprotocol.io/specification/latest/basic/transports", "read", "start must"],
+ ["FastMCP docs", "https://gofastmcp.com/", "do"]
+],
+"4.6.1": [
+ ["MCP docs - Build an MCP client", "https://modelcontextprotocol.io/docs/develop/build-client", "do", "start must"],
+ ["MCP Python SDK (client section)", "https://github.com/modelcontextprotocol/python-sdk", "ref"]
+],
+"4.6.2": [
+ ["Claude docs - MCP connector (remote servers via the API)", "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector", "ref", "start must"],
+ ["MCP reference servers", "https://github.com/modelcontextprotocol/servers", "ref"]
+],
+"4.6.3": [
+ ["MCP spec - Authorization", "https://modelcontextprotocol.io/specification/latest/basic/authorization", "read", "must"],
+ ["MCP - Security best practices", "https://modelcontextprotocol.io/specification/latest/basic/security_best_practices", "read", "start"],
+ ["OAuth 2.1 draft (IETF)", "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/", "ref"]
+],
+"4.6.4": [
+ ["Anthropic Academy - MCP: Advanced Topics", "https://anthropic.skilljar.com/model-context-protocol-advanced-topics", "watch", "start"],
+ ["MCP docs - Build an MCP client", "https://modelcontextprotocol.io/docs/develop/build-client", "do", "must"]
+],
+"P4a": [
+ ["Anthropic - Building effective agents", "https://www.anthropic.com/research/building-effective-agents", "read", "start"],
+ ["LangGraph docs (human-in-the-loop for approving matches)", "https://docs.langchain.com/oss/python/langgraph/overview", "ref", "must"],
+ ["pandas - Merge, join, concatenate (matching transactions)", "https://pandas.pydata.org/docs/user_guide/merging.html", "ref"]
+],
+"P4b": [
+ ["MCP docs - Build an MCP server", "https://modelcontextprotocol.io/docs/develop/build-server", "do", "start must"],
+ ["MCP spec - Resources (expose documents)", "https://modelcontextprotocol.io/specification/latest/server/resources", "ref"],
+ ["MCP reference servers (filesystem server is a good model)", "https://github.com/modelcontextprotocol/servers", "ref"]
+],
+"5.1.1": [
+ ["Hugging Face LLM Course - ch. 11, Supervised Fine-Tuning", "https://huggingface.co/learn/llm-course/chapter11/1", "do", "start must"],
+ ["LLMs-from-scratch - ch. 5-7 (pretraining and fine-tuning)", "https://github.com/rasbt/LLMs-from-scratch", "do"],
+ ["Karpathy - Deep Dive into LLMs like ChatGPT", "https://www.youtube.com/watch?v=7xTGNNLPyMI", "watch"]
+],
+"5.1.2": [
+ ["Hugging Face Datasets docs", "https://huggingface.co/docs/datasets", "ref", "start must"],
+ ["Zhou et al. - LIMA: Less Is More for Alignment (paper)", "https://arxiv.org/abs/2305.11206", "read"]
+],
+"5.1.3": [
+ ["Transformers - Chat templates", "https://huggingface.co/docs/transformers/main/en/chat_templating", "read", "start must"],
+ ["Stanford Alpaca (instruction dataset format)", "https://github.com/tatsu-lab/stanford_alpaca", "ref"]
+],
+"5.1.4": [
+ ["TRL - SFT Trainer", "https://huggingface.co/docs/trl/sft_trainer", "do", "start must"],
+ ["TRL documentation", "https://huggingface.co/docs/trl", "ref"]
+],
+"5.2.1": [
+ ["PEFT documentation", "https://huggingface.co/docs/peft", "read"],
+ ["Sebastian Raschka - Practical tips for finetuning LLMs using LoRA", "https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms", "read", "start must"]
+],
+"5.2.2": [
+ ["Hu et al. - LoRA: Low-Rank Adaptation (paper)", "https://arxiv.org/abs/2106.09685", "read"],
+ ["Thinking Machines - LoRA Without Regret", "https://thinkingmachines.ai/blog/lora/", "read"],
+ ["LLMs-from-scratch - Appendix E, LoRA from scratch", "https://github.com/rasbt/LLMs-from-scratch", "do", "start must"]
+],
+"5.2.3": [
+ ["PEFT quicktour", "https://huggingface.co/docs/peft/quicktour", "do", "start must"],
+ ["Unsloth docs (fast LoRA/QLoRA, free Colab notebooks)", "https://unsloth.ai/docs", "do"]
+],
+"5.2.4": [
+ ["EleutherAI lm-evaluation-harness", "https://github.com/EleutherAI/lm-evaluation-harness", "do", "start must"],
+ ["Hugging Face Evaluate docs", "https://huggingface.co/docs/evaluate", "ref"]
+],
+"5.3.1": [
+ ["Dettmers et al. - QLoRA (paper)", "https://arxiv.org/abs/2305.14314", "read"],
+ ["Hugging Face - Making LLMs accessible with bitsandbytes, 4-bit and QLoRA", "https://huggingface.co/blog/4bit-transformers-bitsandbytes", "read", "start must"],
+ ["bitsandbytes docs", "https://huggingface.co/docs/bitsandbytes", "ref"]
+],
+"5.3.2": [
+ ["Transformers - Efficient training on a single GPU", "https://huggingface.co/docs/transformers/perf_train_gpu_one", "read", "start must"],
+ ["EleutherAI - Transformer Math 101 (memory and compute)", "https://blog.eleuther.ai/transformer-math/", "read"],
+ ["Hugging Face - The Ultra-Scale Playbook", "https://huggingface.co/spaces/nanotron/ultrascale-playbook", "read"]
+],
+"5.3.3": [
+ ["Rafailov et al. - Direct Preference Optimization (paper)", "https://arxiv.org/abs/2305.18290", "read"],
+ ["TRL - DPO Trainer", "https://huggingface.co/docs/trl/dpo_trainer", "do", "must"],
+ ["Nathan Lambert - RLHF Book (free)", "https://rlhfbook.com/", "read", "start"]
+],
+"5.3.4": [
+ ["PEFT - LoRA guide (merge_and_unload, multiple adapters)", "https://huggingface.co/docs/peft/developer_guides/lora", "ref", "start must"],
+ ["mergekit - model merging toolkit", "https://github.com/arcee-ai/mergekit", "do"],
+ ["vLLM - LoRA adapters", "https://docs.vllm.ai/en/latest/features/lora/", "ref"]
+],
+"5.3.5": [
+ ["EleutherAI lm-evaluation-harness", "https://github.com/EleutherAI/lm-evaluation-harness", "do", "start must"],
+ ["Hugging Face LightEval", "https://huggingface.co/docs/lighteval", "ref"],
+ ["Hamel Husain - Your AI Product Needs Evals", "https://hamel.dev/blog/posts/evals/", "read"]
+],
+"P5": [
+ ["Unsloth docs (fine-tuning notebooks)", "https://unsloth.ai/docs", "do", "start must"],
+ ["TRL - SFT Trainer", "https://huggingface.co/docs/trl/sft_trainer", "ref"],
+ ["Pydantic (score extracted metadata against a schema)", "https://pydantic.dev/docs/validation/latest/get-started/", "ref"]
+],
+"6.1.1": [
+ ["Lilian Weng - Large Transformer Model Inference Optimization", "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/", "read"],
+ ["Databricks - LLM Inference Performance Engineering", "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices", "read", "start must"],
+ ["AI Engineering (Chip Huyen) - ch. 9, Inference optimization", "https://www.oreilly.com/library/view/ai-engineering/9781098166298/", "read"]
+],
+"6.1.2": [
+ ["llama.cpp", "https://github.com/ggml-org/llama.cpp", "do"],
+ ["Ollama", "https://github.com/ollama/ollama", "do", "start must"]
+],
+"6.1.3": [
+ ["vLLM documentation", "https://docs.vllm.ai/en/latest/", "do", "start"],
+ ["Kwon et al. - PagedAttention / vLLM (paper)", "https://arxiv.org/abs/2309.06180", "read"],
+ ["vLLM - OpenAI-compatible server", "https://docs.vllm.ai/en/latest/serving/openai_compatible_server/", "ref", "must"]
+],
+"6.1.4": [
+ ["OpenAI API reference - Chat Completions (the de facto format)", "https://developers.openai.com/api/reference/resources/chat", "ref", "start"],
+ ["MDN - Using server-sent events", "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events", "read"],
+ ["FastAPI - Custom responses (StreamingResponse)", "https://fastapi.tiangolo.com/advanced/custom-response/", "ref", "must"]
+],
+"6.2.1": [
+ ["Horace He - Making Deep Learning Go Brrrr From First Principles", "https://horace.io/brrr_intro.html", "read", "start must"],
+ ["Modal - GPU Glossary", "https://modal.com/gpu-glossary", "read"],
+ ["EleutherAI - Transformer Math 101", "https://blog.eleuther.ai/transformer-math/", "read"]
+],
+"6.2.2": [
+ ["Anyscale - Continuous batching for LLM inference", "https://www.anyscale.com/blog/continuous-batching-llm-inference", "read", "start must"],
+ ["Lilian Weng - Inference Optimization (KV cache, quantization)", "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/", "read"],
+ ["Kwon et al. - PagedAttention (KV cache memory)", "https://arxiv.org/abs/2309.06180", "read"]
+],
+"6.2.3": [
+ ["Docker - Get started", "https://docs.docker.com/learn/", "do", "start must"],
+ ["Docker Compose docs", "https://docs.docker.com/compose/", "ref"],
+ ["NVIDIA Container Toolkit install guide", "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html", "ref"],
+ ["vLLM - Using Docker", "https://docs.vllm.ai/en/latest/deployment/docker/", "ref"]
+],
+"6.2.4": [
+ ["LiteLLM Proxy (model gateway, routing, keys)", "https://docs.litellm.ai/docs/simple_proxy", "do", "start must"],
+ ["NGINX - HTTP load balancing", "https://nginx.org/en/docs/http/load_balancing.html", "ref"],
+ ["Python asyncio docs", "https://docs.python.org/3/library/asyncio.html", "ref"]
+],
+"6.2.5": [
+ ["Google Cloud Run - Deploy a Python service", "https://docs.cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-python-service", "do", "start must"],
+ ["Azure Container Apps overview", "https://learn.microsoft.com/en-us/azure/container-apps/overview", "ref"],
+ ["Amazon ECS - Developer guide", "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html", "ref"]
+],
+"6.3.1": [
+ ["OpenTelemetry - Python", "https://opentelemetry.io/docs/languages/python/", "do", "start must"],
+ ["OpenTelemetry - Generative AI semantic conventions", "https://opentelemetry.io/docs/specs/semconv/gen-ai/", "ref"],
+ ["Langfuse docs", "https://langfuse.com/docs", "ref"]
+],
+"6.3.2": [
+ ["Prometheus - Getting started", "https://prometheus.io/docs/prometheus/latest/getting_started/", "do", "start"],
+ ["Prometheus Python client", "https://github.com/prometheus/client_python", "ref"],
+ ["Grafana - Getting started", "https://grafana.com/docs/grafana/latest/fundamentals/getting-started/", "do", "must"]
+],
+"6.3.3": [
+ ["OWASP API Security Top 10", "https://api-security.owasp.org/", "read"],
+ ["FastAPI - Security tutorial", "https://fastapi.tiangolo.com/tutorial/security/", "do", "start must"],
+ ["MLflow documentation (model registry, versioning)", "https://mlflow.org/docs/latest/", "ref"]
+],
+"6.3.4": [
+ ["Google SRE book (free)", "https://sre.google/sre-book/table-of-contents/", "read"],
+ ["Google SRE Workbook (free)", "https://sre.google/workbook/table-of-contents/", "read"],
+ ["Eugene Yan - Patterns for Building LLM-based Systems", "https://eugeneyan.com/writing/llm-patterns/", "read", "start must"]
+],
+"P6": [
+ ["vLLM - Using Docker", "https://docs.vllm.ai/en/latest/deployment/docker/", "do", "start must"],
+ ["LiteLLM Proxy", "https://docs.litellm.ai/docs/simple_proxy", "do"],
+ ["Prometheus - Getting started", "https://prometheus.io/docs/prometheus/latest/getting_started/", "ref"]
+],
+"C1": [
+ ["LiteLLM Proxy - model list and routing", "https://docs.litellm.ai/docs/simple_proxy", "ref", "start must"],
+ ["MLflow documentation (model registry)", "https://mlflow.org/docs/latest/", "ref"]
+],
+"C2": [
+ ["vLLM documentation", "https://docs.vllm.ai/en/latest/", "ref", "start must"],
+ ["Ollama", "https://github.com/ollama/ollama", "ref"]
+],
+"C3": [
+ ["pgvector README", "https://github.com/pgvector/pgvector", "ref"],
+ ["Reuse your Phase 3 project code", "", "do", "start must"]
+],
+"C4": [
+ ["LangGraph docs", "https://docs.langchain.com/oss/python/langgraph/overview", "ref"],
+ ["Reuse your Phase 4 agent code", "", "do", "start must"]
+],
+"C5": [
+ ["MCP docs - Build an MCP client", "https://modelcontextprotocol.io/docs/develop/build-client", "ref", "start must"],
+ ["MCP spec - Authorization", "https://modelcontextprotocol.io/specification/latest/basic/authorization", "ref"]
+],
+"C6": [
+ ["FastAPI - Security tutorial", "https://fastapi.tiangolo.com/tutorial/security/", "ref", "start"],
+ ["OWASP API Security Top 10", "https://api-security.owasp.org/", "read", "must"]
+],
+"C7": [
+ ["OpenTelemetry - Python", "https://opentelemetry.io/docs/languages/python/", "ref", "start must"],
+ ["Langfuse docs", "https://langfuse.com/docs", "ref"]
+],
+"C8": [
+ ["Ragas documentation", "https://docs.ragas.io/en/stable/", "ref", "start must"],
+ ["EleutherAI lm-evaluation-harness", "https://github.com/EleutherAI/lm-evaluation-harness", "ref"]
+],
+"C9": [
+ ["The C4 model for architecture diagrams", "https://c4model.com/", "read", "start"],
+ ["FastAPI - automatic OpenAPI docs", "https://fastapi.tiangolo.com/tutorial/first-steps/", "ref", "must"]
+],
+"C10": [
+ ["pytest documentation", "https://docs.pytest.org/en/stable/", "ref", "start must"],
+ ["GitHub Actions documentation", "https://docs.github.com/en/actions", "ref"],
+ ["Docker Compose docs", "https://docs.docker.com/compose/", "ref"]
+],
+"C11": [
+ ["AI Engineering (Chip Huyen) - evaluation and inference chapters", "https://www.oreilly.com/library/view/ai-engineering/9781098166298/", "read", "start must"],
+ ["Databricks - LLM Inference Performance Engineering (metrics to report)", "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices", "read"]
+],
+"C12": [
+ ["OBS Studio (free screen recording)", "https://obsproject.com/", "ref", "start must"]
+]
+}

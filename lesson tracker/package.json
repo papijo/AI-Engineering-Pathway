@@ -1,0 +1,9 @@
+{
+  "name": "ai-engineering-tracker",
+  "private": true,
+  "description": "Local AI engineering learning tracker",
+  "scripts": {
+    "start": "node --watch-path=server.js --watch-path=build-maths.js server.js",
+    "start:once": "node server.js"
+  }
+}

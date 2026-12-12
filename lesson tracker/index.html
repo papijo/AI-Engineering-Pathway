@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Engineering Learning Tracker</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1f1f1c;--mut:#6b6b64;--card:#fff;--bd:#e2e2dc;--ac:#2f6fed;--ok:#1d8a4e;--warn:#b7791f;--rev:#c2410c;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171716;--fg:#ececE8;--mut:#a3a39b;--card:#212120;--bd:#35352f;--ac:#6b9bff;--ok:#4cc27f;--warn:#e0b04a;--rev:#f08a5d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171716;--fg:#ececE8;--mut:#a3a39b;--card:#212120;--bd:#35352f;--ac:#6b9bff;--ok:#4cc27f;--warn:#e0b04a;--rev:#f08a5d;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:900px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}
+.bar{height:10px;background:var(--bd);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.stat{flex:1;min-width:110px}.stat b{font-size:20px;display:block}.stat span{color:var(--mut);font-size:12px}
+details{margin-bottom:10px}summary{cursor:pointer;font-weight:600;padding:10px 12px;background:var(--card);border:1px solid var(--bd);border-radius:10px;list-style:none}
+summary small{color:var(--mut);font-weight:400;margin-left:6px}
+.mod{margin:8px 0 0 0;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card)}
+.mod h3{font-size:14px;margin:0 0 2px}.meta{color:var(--mut);font-size:12px;margin-bottom:6px}
+.l{display:grid;grid-template-columns:48px 1fr 150px;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--bd)}
+.l .d{color:var(--mut);font-size:12px;display:block}
+@media(max-width:600px){.l{grid-template-columns:1fr}.l .id{font-weight:600}}
+select,input{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:5px 8px;max-width:100%}
+.s-ip{border-color:var(--ac)}.s-rr{border-color:var(--rev)}.s-c{border-color:var(--ok)}
+.as{margin-top:8px;padding:8px;border:1px dashed var(--bd);border-radius:8px;font-size:13px}
+.badge{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--bd);margin-left:6px}
+.pass{color:var(--ok);border-color:var(--ok)}.fail{color:var(--rev);border-color:var(--rev)}
+.must{color:var(--warn);border-color:var(--warn);font-weight:600}.start{color:var(--ac);border-color:var(--ac);font-weight:600}.opt{opacity:.9}.note{font-size:13px;color:var(--mut)}
+button{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:8px;padding:5px 10px;cursor:pointer}
+ul.t{margin:6px 0 0;padding-left:18px}
+.ti{cursor:pointer;color:var(--ac)}.ti:hover{text-decoration:underline}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;z-index:20;align-items:center;justify-content:center;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px))}.ov.on{display:flex}
+.bx{background:var(--card);border:1px solid var(--bd);border-radius:14px;max-width:560px;width:100%;max-height:85vh;overflow:auto;padding:18px;position:relative}
+.bx h2{font-size:18px;margin:0 28px 2px 0}.bx h4{margin:14px 0 4px;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.bx p{margin:0}.bx ul,.bx ol{margin:0;padding-left:20px}.bx textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px}
+.x{position:absolute;top:10px;right:10px;padding:2px 9px}
+ul.mat{list-style:none;padding-left:0!important}ul.mat li{margin:4px 0}ul.mat a{color:var(--ac)}
+.k{display:inline-block;min-width:44px;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);border:1px solid var(--bd);border-radius:6px;padding:0 5px;margin-right:6px;text-align:center}
+.mc{color:var(--mut);font-size:12px}
+</style></head><body><main>
+<h1>AI Engineering Learning Tracker</h1>
+<p class="sub">24 weeks + setup week. Progress saves to data.json on this computer.</p>
+
+<div class="card">
+<div class="bar"><i id="pb"></i></div>
+<div class="row" style="margin-top:12px">
+<div class="stat"><b id="s1">0%</b><span>lessons done</span></div>
+<div class="stat"><b id="s2">0</b><span>to review</span></div>
+<div class="stat"><b id="s3">0 / 0</b><span>gates passed</span></div>
+<div class="stat"><b id="s4">–</b><span>current week</span></div>
+</div>
+<div class="row" style="margin-top:12px">
+<label>Start date <input type="date" id="start"></label>
+<label><input type="checkbox" id="skip5"> Skip optional Phase 5 (no GPU or budget)</label>
+</div>
+<p class="note" id="pace"></p>
+</div>
+
+<div class="card">
+<b>How to use it</b>
+<ul class="t">
+<li><span class="badge must" style="margin:0">Must know</span> marks the 55 lessons to learn properly. For the rest, understanding the idea is enough at first.</li>
+<li>Inside a lesson, <span class="badge start" style="margin:0">Start here</span> is what to open first and <span class="badge must" style="margin:0">Must do</span> is the one to complete (often the same item). The rest is optional.</li>
+<li>Set a status for each lesson: Not started, In progress, Review required, Completed. Mark Completed only after you finish the deliverable and can explain it without notes.</li>
+<li>Enter your module assessment score. Below 75%, go back to the lessons and retake it before moving on.</li>
+<li>Weekly rhythm (12 h): 3 h lessons, 3 h lessons, 3 h coding, 3 h assignment and assessment. If a week slips, take the buffer; do not skip the assessment.</li>
+<li>Keep every deliverable in one Git repo, one folder per lesson. The repo is your real proof of progress.</li>
+<li>For fast-changing tools (MCP, vLLM, LangGraph), use the current official docs, not old tutorials.</li>
+</ul></div>
+
+<details class="card" id="corebox" style="display:none"><summary style="border:0;padding:0;background:none">Core resources (used across many phases)</summary><ul class="mat" id="core"></ul>
+<p class="note">Click any lesson title to see its own materials. Kinds: READ (article, docs, paper), WATCH (video, course), DO (hands-on code), REF (reference to keep open).</p></details>
+
+<div id="app"></div>
+<div class="ov" id="ov"><div class="bx" id="bx"></div></div>
+</main>
+<script>
+var D=[
+{p:"Phase 0: Setup",w:"Week 0",mods:[{id:"0.1",t:"Setup and readiness",n:"New: do this before Week 1.",L:[
+["0.1.1","Python environment, Git repo, project structure","Repo with README"],
+["0.1.2","Compute and budget plan: local GPU, Colab or cloud credits","Written compute plan"],
+["0.1.3","Maths check: vectors, derivatives, probability","Self-test and gap list"]]}]},
+{p:"Phase 1: ML and Deep Learning Foundations",w:"Weeks 1–4",mods:[
+{id:"1.1",t:"Introduction to Machine Learning",w:"Week 1",L:[
+["1.1.1","What is AI? AI vs ML vs Deep Learning","Concept notes"],
+["1.1.2","Types of ML: supervised, unsupervised, reinforcement","ML examples classification"],
+["1.1.3","Datasets, features, labels, train/validation/test","Prepare a dataset in Python"]]},
+{id:"1.2",t:"Maths and ML Algorithms",w:"Week 2",L:[
+["1.2.1","Linear algebra: vectors, matrices, multiplication","NumPy matrix operations"],
+["1.2.2","Probability and statistics for ML","Statistical experiments"],
+["1.2.3","Linear and logistic regression","Implement regression"],
+["1.2.4","Loss functions, optimisation, gradient descent","Implement gradient descent"],
+["1.2.5","Overfitting, regularisation and classification metrics","Model evaluated with precision, recall and a confusion matrix"]]},
+{id:"1.3",t:"Neural Networks and PyTorch",w:"Weeks 3–4",L:[
+["1.3.1","Neurons, weights, biases, activations","Implement a single neuron"],
+["1.3.2","Feed-forward networks","Build a network in NumPy"],
+["1.3.3","Forward propagation","Implement forward propagation"],
+["1.3.4","Backpropagation and the chain rule","Implement backpropagation"],
+["1.3.5","PyTorch tensors, autograd, nn.Module","Rebuild network in PyTorch"],
+["1.3.6","Training loops, optimisers, evaluation","Train and evaluate a model"]],
+A:"Build a neural network for a classification problem. Explain architecture, loss, optimisation and results."}]},
+{p:"Phase 2: Transformers, LLMs and Model Engineering",w:"Weeks 5–7",mods:[
+{id:"2.1",t:"NLP and Tokenisation",w:"Week 5",L:[
+["2.1.1","Intro to NLP and language modelling","NLP concept notes"],
+["2.1.2","Tokenisation and subword tokenisation","Build a basic tokenizer"],
+["2.1.3","Word embeddings","Generate and inspect embeddings"]]},
+{id:"2.2",t:"Transformer Architecture",w:"Week 6",L:[
+["2.2.1","Why transformers replaced older sequence models","Architecture comparison"],
+["2.2.2","Attention and self-attention","Scaled dot-product attention"],
+["2.2.3","Multi-head attention, positional encoding","Attention components"],
+["2.2.4","Transformer blocks, encoder, decoder, GPT","Simplified transformer block"]]},
+{id:"2.3",t:"LLM Engineering and Inference",w:"Week 7",n:"New: lesson 2.3.5 on hosted APIs, since most production AI uses them.",L:[
+["2.3.1","Pretraining and instruction tuning","Model lifecycle notes"],
+["2.3.2","Generation, context windows, sampling","Generation experiments"],
+["2.3.3","Open-weight models, formats, quantisation","Compare model configurations"],
+["2.3.4","Running models with Ollama and Hugging Face","Local LLM application"],
+["2.3.5","Hosted LLM APIs: cost, latency, rate limits, retries","API wrapper that logs tokens and cost"]],
+A:"Run an open-weight model, call it programmatically, and explain tokenisation, generation and inference."},
+{id:"2.4",t:"Prompting and Context Engineering",w:"Added (no set week)",n:"Added. Do this before Phase 3.",L:[
+["2.4.1","Prompt fundamentals: instructions, context, examples","Prompt set for one task, with before and after outputs"],
+["2.4.2","Structured output and testing prompt changes","Schema-checked extraction prompt, compared across versions"],
+["2.4.3","Context management: the window, compaction, prompt caching","Long conversation app that logs tokens with and without caching"],
+["2.4.4","Reasoning models: when the extra cost and delay pay off","Comparison of quality, cost and latency on the same tasks"]]},
+{id:"2.5",t:"Evaluation and Testing",w:"Added (no set week)",n:"Added. The RAG and agent evaluation lessons build on this.",L:[
+["2.5.1","Success criteria, test sets and error analysis","Test set and a categorised list of failures"],
+["2.5.2","Using a model as a judge, and its limits","Judge prompt checked against your own labels"],
+["2.5.3","Testing and CI for LLM applications","Tests and evals that run on every push"]]}]},
+{p:"Phase 3: Retrieval-Augmented Generation",w:"Weeks 8–11",mods:[
+{id:"3.1",t:"RAG Fundamentals and Document Processing",w:"Week 8",n:"New: 3.1.5 starts evaluation early. Reuse this eval set through the whole phase.",L:[
+["3.1.1","What is RAG and why","RAG architecture diagram"],
+["3.1.2","Document ingestion and extraction","PDF/DOCX parser"],
+["3.1.3","Cleaning and metadata extraction","Preprocessing pipeline"],
+["3.1.4","Chunking strategies","Compare three chunking methods"],
+["3.1.5","Build a 20-question eval set from your documents","Eval set file"],
+["3.1.6","Difficult documents: scans, OCR, tables and vision models","Extraction accuracy compared on scanned and table-heavy files"]]},
+{id:"3.2",t:"Embeddings and Vector Databases",w:"Week 9",L:[
+["3.2.1","Embedding models","Embedding experiment"],
+["3.2.2","Similarity metrics and vector search","Similarity search"],
+["3.2.3","Vector databases and indexing","PostgreSQL + pgvector setup"],
+["3.2.4","Metadata filtering and retrieval","Filtered retrieval engine"]]},
+{id:"3.3",t:"Advanced Retrieval",w:"Week 10",L:[
+["3.3.1","Keyword search and BM25","Keyword search"],
+["3.3.2","Hybrid search","Vector + keyword retrieval"],
+["3.3.3","Reranking and cross-encoders","Reranking"],
+["3.3.4","Query rewriting","Improved retrieval pipeline"]]},
+{id:"3.4",t:"RAG Generation and Evaluation",w:"Week 11",n:"New: 3.4.5 covers prompt injection and document security.",L:[
+["3.4.1","Context construction and prompting","Context builder"],
+["3.4.2","Answers and source citations","Cited Q&A API"],
+["3.4.3","RAG evaluation metrics","Evaluation report"],
+["3.4.4","Optimisation and failure analysis","Improved RAG"],
+["3.4.5","Prompt injection and document security basics","Threat notes and mitigations"],
+["3.4.6","Per-user access control and personal data","Retrieval that only returns what the user may see, with a test proving it"],
+["P3","Project: Enterprise Document Intelligence","Working application"]],
+A:"Assess retrieval quality, document processing, citations, evaluation and architecture."}]},
+{p:"Phase 4: AI Agents and MCP",w:"Weeks 12–17",mods:[
+{id:"4.1",t:"Agent Fundamentals",w:"Week 12",L:[
+["4.1.1","What are AI agents?","Agent architecture"],
+["4.1.2","Tool and function calling","Tool-calling app"],
+["4.1.3","Structured outputs and tool schemas","Typed tool definitions"],
+["4.1.4","Execution loops and ReAct","Agent without a framework"]]},
+{id:"4.2",t:"Agent State, Memory, Planning",w:"Week 13",L:[
+["4.2.1","State and conversation management","Stateful agent"],
+["4.2.2","Short and long-term memory","Memory implementation"],
+["4.2.3","Planning and task decomposition","Multi-step planner"],
+["4.2.4","Retries and error handling","Reliable execution engine"]]},
+{id:"4.3",t:"Orchestration with LangGraph",w:"Week 14",L:[
+["4.3.1","LangGraph architecture","Basic graph"],
+["4.3.2","Nodes, edges, conditional routing","Conditional workflow"],
+["4.3.3","Persistence, checkpoints, interrupts","Resumable agent"],
+["4.3.4","Human-in-the-loop approvals","Approval-enabled agent"]]},
+{id:"4.4",t:"Advanced Agent Architectures",w:"Week 15",L:[
+["4.4.1","Router and sequential patterns","Workflow implementation"],
+["4.4.2","Parallel and supervisor patterns","Multi-agent experiment"],
+["4.4.3","Agent evaluation and observability","Trace analysis"],
+["4.4.4","Agent security and guardrails","Secured agent"]]},
+{id:"4.5",t:"MCP Fundamentals",w:"Week 16",n:"Use the current official MCP specification and docs.",L:[
+["4.5.1","MCP architecture and concepts","Architecture diagram"],
+["4.5.2","JSON-RPC and lifecycle","Protocol experiment"],
+["4.5.3","Tools, resources, prompts","Basic MCP server"],
+["4.5.4","Transports: stdio and Streamable HTTP","Two transports"]]},
+{id:"4.6",t:"Advanced MCP Engineering",w:"Week 17",L:[
+["4.6.1","Building MCP clients","MCP client"],
+["4.6.2","Remote MCP server integration","Remote integration"],
+["4.6.3","Authentication and security","Secured MCP server"],
+["4.6.4","Integrating MCP with AI apps","Complete integration"],
+["P4a","Project: Financial reconciliation agent","Working agent"],
+["P4b","Project: DMS MCP server","Working server"]],
+A:"Assess the agent and MCP projects together: tools, state, security, observability."}]},
+{p:"Phase 5: Fine-tuning (optional)",w:"Weeks 18–21",opt:1,mods:[
+{id:"5.1",t:"Training Data and Fine-tuning Foundations",w:"Week 18",n:"Optional. For most enterprise cases RAG and good prompting come first. Do this if you have GPU access or cloud credits.",L:[
+["5.1.1","Pretraining vs fine-tuning","Lifecycle comparison"],
+["5.1.2","Dataset preparation and cleaning","Prepared dataset"],
+["5.1.3","Instruction datasets, chat templates","Training dataset"],
+["5.1.4","SFT and training objectives","Training configuration"]]},
+{id:"5.2",t:"Parameter-Efficient Fine-tuning",w:"Week 19",L:[
+["5.2.1","Full vs parameter-efficient fine-tuning","Comparison"],
+["5.2.2","LoRA maths and architecture","LoRA implementation"],
+["5.2.3","PEFT and Hugging Face","Fine-tuning experiment"],
+["5.2.4","Training evaluation","Evaluation report"]]},
+{id:"5.3",t:"Advanced Fine-tuning",w:"Weeks 20–21",L:[
+["5.3.1","Quantisation and QLoRA","Quantised model"],
+["5.3.2","Training optimisation, GPU memory","Cloud GPU experiment"],
+["5.3.3","DPO and preference optimisation","Preference experiment"],
+["5.3.4","Model merging, adapter deployment","Deployable model"],
+["5.3.5","Base vs fine-tuned comparison","Final evaluation"],
+["P5","Project: fine-tune a model for document metadata extraction","Fine-tuned model"]],
+A:"Assess dataset quality, training setup and base vs fine-tuned results."}]},
+{p:"Phase 6: Deployment and Production AI",w:"Weeks 22–24",mods:[
+{id:"6.1",t:"Model Serving",w:"Week 22",L:[
+["6.1.1","Inference architecture","Architecture diagram"],
+["6.1.2","Ollama and llama.cpp","Local inference service"],
+["6.1.3","vLLM and serving","vLLM deployment"],
+["6.1.4","OpenAI-compatible APIs, streaming","Model API"]]},
+{id:"6.2",t:"Performance and Infrastructure",w:"Week 23",L:[
+["6.2.1","GPU architecture and memory","GPU resource analysis"],
+["6.2.2","Quantisation, batching, KV caching","Performance experiment"],
+["6.2.3","Docker and production deployment","Containerised service"],
+["6.2.4","Routing, concurrency, scalability","Model gateway"],
+["6.2.5","Deploying to a cloud provider","One service running in the cloud, with secrets and a cost limit"]]},
+{id:"6.3",t:"Production Operations",w:"Week 24",L:[
+["6.3.1","AI observability and tracing","Instrumented service"],
+["6.3.2","Prometheus, Grafana, metrics","Monitoring dashboard"],
+["6.3.3","Security, auth, model versioning","Secured service"],
+["6.3.4","Production readiness, failure management","Deployment runbook"],
+["P6","Project: self-hosted AI inference platform","Working platform"]],
+A:"Assess the deployed platform: serving, monitoring, security, runbook."}]},
+{p:"Capstone: Enterprise AI Platform",w:"After Week 24 (about 4 weeks suggested)",mods:[
+{id:"CAP",t:"Integration project",n:"An integration project, not more tutorials. Build the pieces, then the deliverables.",L:[
+["C1","Model management: register and switch models","Feature working"],
+["C2","Inference: consume locally hosted models","Feature working"],
+["C3","RAG: knowledge collections and retrieval","Feature working"],
+["C4","Agents: configure and run workflows","Feature working"],
+["C5","MCP: register and connect servers","Feature working"],
+["C6","API gateway: authenticated access","Feature working"],
+["C7","Observability: monitor requests, agents, models","Feature working"],
+["C8","Evaluation: model and RAG quality","Feature working"],
+["C9","Architecture and API documentation","Docs in repo"],
+["C10","Deployment configuration and automated tests","Config and test suite"],
+["C11","Performance and evaluation report","Report"],
+["C12","End-to-end demo","Recorded or live demo"]]}]}
+];
+var MUST="0.1.1 1.1.1 1.1.2 1.1.3 1.2.1 1.2.2 1.2.5 1.3.1 2.1.2 2.1.3 2.2.2 2.3.2 2.3.5 2.4.1 2.4.2 2.4.3 2.5.1 2.5.2 2.5.3 3.1.1 3.1.2 3.1.4 3.1.5 3.1.6 3.2.1 3.2.2 3.2.3 3.2.4 3.3.1 3.3.2 3.3.3 3.4.1 3.4.2 3.4.3 3.4.4 3.4.5 3.4.6 P3 4.1.1 4.1.2 4.1.3 4.1.4 4.2.1 4.2.4 4.3.4 4.4.3 4.4.4 4.5.1 4.5.3 P4a 6.1.4 6.2.3 6.2.5 6.3.1 6.3.3".split(" ");
+function mustTag(id){return MUST.indexOf(id)<0?"":'<span class="badge must">Must know</span>'}
+var K={"0.1":"Virtual environments and dependency tools|Git commits and repo structure|Local GPU vs Colab vs paid cloud|Maths prerequisites: vectors, derivatives, probability",
+"1.1":"AI vs ML vs deep learning|Supervised, unsupervised and reinforcement learning|Features, labels, train/validation/test splits",
+"1.2":"Vectors, matrices, matrix multiplication|Probability and basic statistics|Regression and the loss it minimises|Gradient descent and learning rate|Overfitting and regularisation|Precision, recall and confusion matrices",
+"1.3":"Neurons, weights, biases, activations|Forward pass through layers|Backpropagation and the chain rule|PyTorch tensors, autograd, nn.Module|Training loops and evaluation",
+"2.1":"Language modelling|Tokens, vocabulary, subword methods|Embeddings as vectors of meaning",
+"2.2":"Why attention replaced recurrent models|Queries, keys, values, scaled dot-product attention|Multi-head attention and positional encoding|Transformer block structure",
+"2.3":"Pretraining vs instruction tuning|Context windows, sampling, temperature|Open-weight formats and quantisation|Local inference and hosted APIs",
+"2.4":"Clear instructions and examples|Structured output|Testing and versioning prompts|Context windows, compaction and caching|Reasoning models",
+"2.5":"Success criteria and test sets|Error analysis|Model-as-judge and its limits|Automated tests and CI",
+"3.1":"Why RAG exists|Parsing PDF and DOCX|Cleaning and metadata|Chunking trade-offs|Evaluation sets|OCR, tables and vision models",
+"3.2":"Embedding models|Cosine similarity and vector search|Indexing in pgvector|Metadata filtering",
+"3.3":"BM25 keyword search|Hybrid retrieval|Cross-encoder reranking|Query rewriting",
+"3.4":"Building context for the prompt|Citations|Retrieval and answer metrics|Failure analysis|Prompt injection|Access control and personal data",
+"4.1":"What makes something an agent|Tool and function calling|Structured outputs and schemas|ReAct loops",
+"4.2":"State and conversation history|Short and long-term memory|Planning and decomposition|Retries and error handling",
+"4.3":"Graphs, nodes and edges|Conditional routing|Checkpointing and interrupts|Human approval steps",
+"4.4":"Router, sequential, parallel and supervisor patterns|Tracing and evaluating agents|Guardrails and security",
+"4.5":"MCP architecture|JSON-RPC lifecycle|Tools, resources, prompts|stdio and Streamable HTTP transports",
+"4.6":"MCP clients|Remote servers|Authentication and authorisation|Wiring MCP into applications",
+"5.1":"Pretraining vs fine-tuning|Dataset cleaning|Chat templates|SFT objectives",
+"5.2":"Full vs parameter-efficient tuning|LoRA low-rank maths|PEFT with Hugging Face|Validation",
+"5.3":"Quantisation and QLoRA|GPU memory limits|DPO preference tuning|Adapters and merging|Final comparison",
+"6.1":"Inference architecture|Ollama and llama.cpp|vLLM|OpenAI-compatible APIs and streaming",
+"6.2":"GPU memory|Batching and KV cache|Docker|Routing and concurrency|Cloud deployment",
+"6.3":"Tracing|Prometheus and Grafana|Auth and model versioning|Runbooks and failure handling",
+"CAP":"Integrating all phases into one system|API design and auth|Testing and documentation|Demonstrating end to end"};
+function openM(id){var P,M,L;D.forEach(function(p){p.mods.forEach(function(m){m.L.forEach(function(l){if(l[0]==id){P=p;M=m;L=l}})})});
+ if(!L)return;
+ var k=(K[M.id]||"").split("|").filter(Boolean);
+ var h='<button class="x" id="mx">✕</button><h2>'+esc(L[0]+" · "+L[1])+mustTag(L[0])+'</h2><div class="meta">'+esc(M.id+" "+M.t+" · "+(M.w||P.w))+'</div>'+
+ '<h4>Learning objective</h4><p>By the end you can explain “'+esc(L[1])+'” in your own words and deliver: '+esc(L[2])+'.</p>'+
+ '<h4>What you should learn (module topics)</h4><ul>'+k.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>'+
+ '<h4>What to do</h4><ol><li>Study the theory. Use official docs for fast-changing tools.</li><li>Type out the guided example and explain every line.</li><li>Do the task below yourself, without copying.</li><li>Explain it aloud without notes, then commit it to your repo.</li></ol>'+
+ '<h4>Materials</h4>'+matList(R[id])+
+ '<h4>Task / project</h4><p><b>'+esc(L[2])+'</b></p>'+
+ (M.A?'<h4>Module assessment</h4><p>'+esc(M.A)+'</p>':'')+
+ '<h4>Status</h4><select id="ms">'+ST.map(function(s,i){return '<option value="'+i+'">'+s+'</option>'}).join("")+'</select>'+
+ '<h4>Notes</h4><textarea id="mn" rows="4"></textarea>';
+ document.getElementById("bx").innerHTML=h;
+ var ms=document.getElementById("ms"),mn=document.getElementById("mn");
+ ms.value=S.s[id]||0;mn.value=S.n[id]||"";
+ ms.onchange=function(){S.s[id]=+ms.value;save();var r=document.querySelector('select[data-l="'+id+'"]');if(r)r.value=ms.value;upd()};
+ mn.oninput=function(){S.n[id]=mn.value;save()};
+ document.getElementById("mx").onclick=closeM;
+ document.getElementById("ov").classList.add("on");
+}
+var R={};
+function matList(a){
+ if(!a||!a.length)return '<p class="note">No materials listed yet. Add them to materials.json.</p>';
+ return '<ul class="mat">'+a.map(function(r){
+  var t=r[1]?'<a href="'+esc(r[1])+'" target="_blank" rel="noopener">'+esc(r[0])+'</a>':esc(r[0]);
+  var g=(r[3]||"").split(" ");
+  if(g.indexOf("start")>=0)t+='<span class="badge start">Start here</span>';
+  if(g.indexOf("must")>=0)t+='<span class="badge must">Must do</span>';
+  return '<li><span class="k">'+esc(r[2]||"")+'</span>'+t+'</li>'}).join("")+'</ul>';
+}
+function closeM(){document.getElementById("ov").classList.remove("on")}
+document.getElementById("ov").onclick=function(e){if(e.target===this)closeM()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeM()});
+var ST=["Not started","In progress","Review required","Completed"];
+var S={s:{},a:{},start:"",skip5:false};
+
+var _t,_warned=false;
+function save(){clearTimeout(_t);_t=setTimeout(function(){
+ fetch("/api/state",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(S)})
+ .then(function(r){if(!r.ok)throw 0}).catch(function(){if(!_warned){_warned=true;alert("Could not save to data.json. Is the server running?")}})},300)}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function build(){
+ var h="";
+ D.forEach(function(P,pi){
+  h+='<details'+(pi<2?' open':'')+' class="'+(P.opt?'opt':'')+'"><summary>'+esc(P.p)+'<small>'+esc(P.w)+'</small><span class="badge" id="pp'+pi+'"></span></summary>';
+  P.mods.forEach(function(M){
+   h+='<div class="mod"><h3>'+esc(M.id+" · "+M.t)+'</h3><div class="meta">'+esc(M.w||P.w)+'</div>';
+   if(M.n)h+='<div class="note">'+esc(M.n)+'</div>';
+   M.L.forEach(function(l){
+    h+='<div class="l"><span class="id">'+l[0]+'</span><span class="ti" data-open="'+l[0]+'">'+esc(l[1])+mustTag(l[0])+'<span class="d">Deliverable: '+esc(l[2])+(R[l[0]]?' <span class="mc">· '+R[l[0]].length+' materials</span>':'')+'</span></span><select data-l="'+l[0]+'">'+ST.map(function(s,i){return '<option value="'+i+'">'+s+'</option>'}).join("")+'</select></div>';
+   });
+   if(M.A)h+='<div class="as"><b>Assessment:</b> '+esc(M.A)+'<div class="row" style="margin-top:6px"><label>Score % <input type="number" min="0" max="100" style="width:80px" data-a="'+M.id+'"></label><span class="badge" id="g'+M.id+'"></span></div></div>';
+   h+='</div>';
+  });
+  h+='</details>';
+ });
+ document.getElementById("app").innerHTML=h;
+ document.querySelectorAll("select[data-l]").forEach(function(e){e.value=S.s[e.dataset.l]||0;e.onchange=function(){S.s[e.dataset.l]=+e.value;save();upd()}});
+ document.querySelectorAll("input[data-a]").forEach(function(e){if(S.a[e.dataset.a]!=null)e.value=S.a[e.dataset.a];e.oninput=function(){S.a[e.dataset.a]=e.value===""?null:+e.value;save();upd()}});
+}
+function upd(){
+ var tot=0,done=0,rev=0,gp=0,gt=0;
+ D.forEach(function(P,pi){
+  var skip=P.opt&&S.skip5,pt=0,pd=0;
+  P.mods.forEach(function(M){
+   M.L.forEach(function(l){var v=S.s[l[0]]||0;pt++;if(v==3)pd++;if(v==2)rev++;
+    var sel=document.querySelector('select[data-l="'+l[0]+'"]');if(sel)sel.className=v==1?"s-ip":v==2?"s-rr":v==3?"s-c":""});
+   if(M.A){var sc=S.a[M.id],b=document.getElementById("g"+M.id);
+    if(!skip)gt++;
+    if(sc!=null&&sc>=75){if(!skip)gp++;b.textContent="Gate passed";b.className="badge pass"}
+    else{b.textContent=sc==null?"Gate: not taken":"Below 75%: revisit and retake";b.className="badge "+(sc==null?"":"fail")}}
+  });
+  document.getElementById("pp"+pi).textContent=pd+"/"+pt+(skip?" (skipped)":"");
+  if(!skip){tot+=pt;done+=pd}
+ });
+ var pc=tot?Math.round(done/tot*100):0;
+ document.getElementById("pb").style.width=pc+"%";
+ document.getElementById("s1").textContent=pc+"%";
+ document.getElementById("s2").textContent=rev;
+ document.getElementById("s3").textContent=gp+" / "+gt;
+ var w="–",p="";
+ if(S.start){var d=Math.floor((Date.now()-new Date(S.start+"T00:00:00"))/864e5/7);
+  w=d<0?"Not started":(d>24?"Past 24":"Week "+d);
+  if(d>=1&&d<=24){var exp=Math.round(d/24*100);p="Planned pace by now is about "+exp+"% of the core lessons. "+(pc>=exp?"You are on track.":"You are behind; use the buffer rather than skipping assessments.")}}
+ document.getElementById("s4").textContent=w;
+ document.getElementById("pace").textContent=p;
+}
+function init(){
+var st=document.getElementById("start"),sk=document.getElementById("skip5");
+S.n=S.n||{};
+st.value=S.start||"";sk.checked=!!S.skip5;
+st.onchange=function(){S.start=st.value;save();upd()};
+sk.onchange=function(){S.skip5=sk.checked;save();upd()};
+build();upd();
+document.querySelectorAll("[data-open]").forEach(function(e){e.onclick=function(){openM(e.dataset.open)}});
+}
+fetch("/materials.json").then(function(r){return r.json()}).then(function(m){R=m||{};
+ if(R._core){document.getElementById("core").outerHTML=matList(R._core);document.getElementById("corebox").style.display=""}
+}).catch(function(){}).then(function(){return fetch("/api/state")}).then(function(r){return r.json()}).then(function(d){S=Object.assign(S,d)}).catch(function(){}).then(init);
+</script></body></html>
